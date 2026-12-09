@@ -64,15 +64,6 @@ a{color:inherit}
 dialog[open]{animation:pop .5s var(--ease)}dialog[open]::backdrop{animation:fade .4s ease}
 dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fadeOut .28s ease forwards}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1!important;transform:none!important;clip-path:none!important}}
-/* Кнопки и плашки — скруглённые прямоугольники вместо капсул и кругов; цвета и тени прежние */
-:root .btn:not(.plain){border-radius:14px}
-:root .nav{border-radius:18px}
-:root .nav a.w,:root .nav a.l{border-radius:12px}
-:root .x{border-radius:12px}
-:root .snd{border-radius:12px}
-:root .pill{border-radius:9px}
-:root .nm em{border-radius:11px}
-:root .role,:root .chip{border-radius:8px}
 </style>
 </head>
 <body>
@@ -120,16 +111,18 @@ body::before{content:"";position:absolute;z-index:0;top:0;bottom:0;left:0;right:
 .cg .main{stroke:#c4d4e8}.cg .dash{stroke-dasharray:3 4}.cg .xm{stroke:var(--moss);stroke-opacity:.45}.cg .dim{stroke:var(--beige)}
 .cg text{font:500 10px Manrope,sans-serif;letter-spacing:.04em;fill:var(--beige)}
 .cg text.k{font-weight:700;fill:var(--navy2);opacity:.55}
-.ct.anim .cg [data-d]{stroke-dasharray:1;stroke-dashoffset:1;animation:draw .3s cubic-bezier(.4,0,.2,1) forwards;animation-delay:var(--dl)}
-.ct.anim .cg .fade{opacity:0;animation:fadeIn .18s ease forwards;animation-delay:var(--dl)}
-.ct.anim .ln,.ct.anim .fn{opacity:0;filter:blur(6px);animation:rise .28s var(--ease) forwards;animation-delay:calc(.17s + var(--li,0)*.05s)}
-.ct.anim .fn{animation-delay:.22s}
+.ct.anim .cg [data-d]{stroke-dasharray:1;stroke-dashoffset:1;animation:draw .5s cubic-bezier(.65,0,.35,1) forwards;animation-delay:var(--dl)}
+.ct.anim .cg .fade{opacity:0;animation:fadeIn .3s ease forwards;animation-delay:var(--dl)}
+.ct.anim .ln{clip-path:inset(-30% 100% -30% -6%);animation:ink .5s cubic-bezier(.65,0,.35,1) forwards;animation-delay:calc(.38s + var(--li,0)*.14s)}
+.ct.anim .fn{opacity:0;filter:blur(4px);animation:rise .35s var(--ease) forwards}
+.ct.anim .fn{animation-delay:.62s}
 /* пока линии не построены — прячем; если скрипт не сработает, всё равно покажем через 2 с */
 .ct.pre .cg,.ct.pre .ln,.ct.pre .fn{opacity:0;animation:fadeIn .5s ease 2s forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
 @keyframes fadeIn{to{opacity:1}}
 @keyframes rise{to{opacity:1;filter:none}}
-@media (prefers-reduced-motion:reduce){.ct .cg [data-d]{stroke-dashoffset:0!important;stroke-dasharray:none!important}.ct .cg .fade,.ct .ln,.ct .fn,.ct.pre .cg{opacity:1!important;filter:none!important}}
+@keyframes ink{to{clip-path:inset(-30% -6% -30% -6%)}}
+@media (prefers-reduced-motion:reduce){.ct .ln{clip-path:none!important}.ct .cg [data-d]{stroke-dashoffset:0!important;stroke-dasharray:none!important}.ct .cg .fade,.ct .ln,.ct .fn,.ct.pre .cg{opacity:1!important;filter:none!important}}
 @media(max-width:600px){.ct .lines{flex-direction:column;align-items:center;gap:0;font-size:11vw}.ct .cg{left:-18px;width:calc(100% + 36px)}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .hero p{color:var(--soft);font-size:17px;margin:0 0 18px;max-width:44ch}
@@ -384,20 +377,20 @@ if(CT){const NS='http://www.w3.org/2000/svg',cv=document.createElement('canvas')
    if(o){const r=o.getBoundingClientRect();O={cx:r.left-R.left+(M.o.actualBoundingBoxRight-M.o.actualBoundingBoxLeft)/2,cy:base-M.xh/2,rr:Math.max(M.o.actualBoundingBoxRight+M.o.actualBoundingBoxLeft,M.xh)/2+1,xh:M.xh,base}}
   });
   hs.sort((a,b)=>a.y-b.y);
-  hs.forEach((g,i)=>el(svg,'line',{x1:X1,y1:g.y,x2:X2,y2:g.y},g.main?'main':'',i*.025,true));
-  if(W>=560){let last=-99;hs.forEach((g,i)=>{if(g.y-last<12)return;last=g.y;el(svg,'text',{x:X1+10,y:g.y-4},'fade',.22+i*.02).textContent=g.n})}
+  hs.forEach((g,i)=>el(svg,'line',{x1:X1,y1:g.y,x2:X2,y2:g.y},g.main?'main':'',i*.05,true));
+  if(W>=560){let last=-99;hs.forEach((g,i)=>{if(g.y-last<12)return;last=g.y;el(svg,'text',{x:X1+10,y:g.y-4},'fade',.45+i*.04).textContent=g.n})}
   const top=hs[0].y-34,bot=hs[hs.length-1].y+34;
-  words.forEach((w,i)=>{if(w.amp)return;[w.l,w.r].forEach((x,j)=>{el(svg,'line',{x1:x,y1:top,x2:x,y2:bot},'',.06+i*.03+j*.015,true);
-   [w.base,w.cap].forEach(y=>el(svg,'path',{d:`M${x-4} ${y}H${x+4}M${x} ${y-4}V${y+4}`},'xm fade',.3+i*.01))})});
-  if(O){el(svg,'circle',{cx:O.cx,cy:O.cy,r:O.rr},'main',.1,true);
-   el(svg,'circle',{cx:O.cx,cy:O.cy,r:O.rr*1.9},'dash fade',.24);
-   el(svg,'line',{x1:O.cx,y1:O.cy-O.rr*2.3,x2:O.cx,y2:O.cy+O.rr*2.3},'',.12,true);
-   el(svg,'line',{x1:O.cx-O.rr*2.3,y1:O.cy,x2:O.cx+O.rr*2.3,y2:O.cy},'',.14,true);
+  words.forEach((w,i)=>{if(w.amp)return;[w.l,w.r].forEach((x,j)=>{el(svg,'line',{x1:x,y1:top,x2:x,y2:bot},'',.15+i*.06+j*.03,true);
+   [w.base,w.cap].forEach(y=>el(svg,'path',{d:`M${x-4} ${y}H${x+4}M${x} ${y-4}V${y+4}`},'xm fade',.62+i*.04))})});
+  if(O){el(svg,'circle',{cx:O.cx,cy:O.cy,r:O.rr},'main',.25,true);
+   el(svg,'circle',{cx:O.cx,cy:O.cy,r:O.rr*1.9},'dash fade',.5);
+   el(svg,'line',{x1:O.cx,y1:O.cy-O.rr*2.3,x2:O.cx,y2:O.cy+O.rr*2.3},'',.3,true);
+   el(svg,'line',{x1:O.cx-O.rr*2.3,y1:O.cy,x2:O.cx+O.rr*2.3,y2:O.cy},'',.34,true);
    const rx=Math.max(...words.filter(w=>Math.abs(w.base-O.base)<2).map(w=>w.r)),x=rx+Math.min(26,W*.03),y1=O.base-O.xh,y2=O.base;
-   el(svg,'path',{d:`M${x} ${y1}V${y2}M${x-4} ${y1}H${x+4}M${x-4} ${y2}H${x+4}`},'dim fade',.3);
-   el(svg,'text',{x:x+8,y:(y1+y2)/2+3},'k fade',.32).textContent='x'}
+   el(svg,'path',{d:`M${x} ${y1}V${y2}M${x-4} ${y1}H${x+4}M${x-4} ${y2}H${x+4}`},'dim fade',.72);
+   el(svg,'text',{x:x+8,y:(y1+y2)/2+3},'k fade',.76).textContent='x'}
  };
- let go=0;const start=()=>{if(go)return;go=1;try{build();CT.classList.add('anim');setTimeout(()=>CT.classList.remove('anim'),700)}catch(e){console.warn(e)}CT.classList.remove('pre')};
+ let go=0;const start=()=>{if(go)return;go=1;try{build();CT.classList.add('anim');setTimeout(()=>CT.classList.remove('anim'),1400)}catch(e){console.warn(e)}CT.classList.remove('pre')};
  (document.fonts&&document.fonts.ready||Promise.resolve()).then(start,start);setTimeout(start,1200);
  if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',()=>{try{build()}catch(e){}});
  let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(build,80)});
