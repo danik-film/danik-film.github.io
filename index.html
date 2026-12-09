@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Danial Uzakov — видеограф и монтажёр</title>
-<meta name="claude:search" content="Портфолио видеографа и монтажёра из Алматы в тёмно-синей палитре: бледно-голубой фон, глубокий нэви и стальной синий. Веер из трёх вертикальных роликов с шоурилом, бегущая строка клиентов, сетка вертикальных кейсов с превью и плеером, блок обо мне сразу после героя на белой панели, скрещённые бегущие ленты клиентов и навыков.">
+<meta name="claude:search" content="Портфолио видеографа и монтажёра из Алматы в премиальной бело-нэви палитре: белый фон, глубокий тёмно-синий и немного светло-голубого акцента. Веер из трёх вертикальных роликов с шоурилом, бегущая строка клиентов, сетка вертикальных кейсов с превью и плеером, блок обо мне сразу после героя на белой панели, скрещённые бегущие ленты клиентов и навыков.">
 <meta name="description" content="Danial Uzakov — видеограф и монтажёр из Алматы. Съёмка и монтаж вертикальных видео для брендов, школ и экспертов.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://danik-film.github.io/">
@@ -21,9 +21,9 @@
 /* VOICE: спокойный, светлый, живой — структура референса, своя подача.
    IDEA: витрина вертикальных роликов: веер из трёх карточек, кейсы как вертикальные обложки.
    PICTURE: веер — шоурил Brain Up в центре, Bronx и PDD Resmi выглядывают сзади.
-   COLOUR/TYPE: палитра пользователя Navy Study — Pale Blue #E8EEF4, Sky Gray #90A8C0, Steel Blue #3A6090, Deep Navy #162848, Near-Black Navy #0A1020 (+ светлый тинт #C9D6E3). Только Manrope.
+   COLOUR/TYPE: премиальная бело-нэви палитра — White #FFFFFF, Mist #F5F7FA, Ice Blue #E7EDF5, Light Blue #94ABCA, Soft Blue #5F82B3, Deep Navy #13203B, Ink #0D1526. Синий — только акцентом. Только Manrope.
    LAYOUT: меню-таблетка → герой с веером → обо мне на белой панели → две скрещённые бегущие ленты → кейсы 3×2 → подвал. */
-:root{color-scheme:light;--white:#e8eef4;--cream:#c9d6e3;--beige:#90a8c0;--leaf:#3a6090;--moss:#162848;--ink:#0a1020;--soft:#4a5a72;--paper:#fff;--r:22px;--shadow:0 1px 2px rgba(22,40,72,.08),0 10px 28px rgba(22,40,72,.10);--ease:cubic-bezier(.22,.8,.24,1)}
+:root{color-scheme:light;--white:#fff;--cream:#e7edf5;--beige:#94abca;--leaf:#5f82b3;--moss:#13203b;--navy2:#24375f;--ink:#0d1526;--soft:#5b6474;--paper:#f5f7fa;--line:rgba(19,32,59,.08);--r:22px;--shadow:0 1px 2px rgba(19,32,59,.05),0 14px 36px rgba(19,32,59,.08);--ease:cubic-bezier(.22,.8,.24,1)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{margin:0;background:var(--white);color:var(--ink);font:16px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -33,10 +33,10 @@ a{color:inherit}
 .wrap{max-width:1168px;margin:0 auto;padding:0 max(44px,5vw)}
 @media(max-width:600px){.wrap{padding:0 18px}}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px 0 7px;border-radius:999px;background:var(--moss);color:var(--white);font:700 15px Manrope,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .3s var(--ease),background .3s}
-.btn:hover{transform:translateY(-2px);background:var(--leaf)}
+.btn:hover{transform:translateY(-2px);background:var(--navy2)}
 .btn.plain{background:none;color:var(--moss);padding:0 14px}
-.btn.plain:hover{background:none;color:var(--leaf)}
-.ava{overflow:hidden;width:36px;height:36px;border-radius:50%;background:var(--beige);color:var(--moss);display:grid;place-items:center;font:800 12px Manrope,sans-serif;flex:none}
+.btn.plain:hover{background:none;color:var(--navy2)}
+.ava{overflow:hidden;width:36px;height:36px;border-radius:50%;background:var(--cream);color:var(--moss);display:grid;place-items:center;font:800 12px Manrope,sans-serif;flex:none}
 .sec{padding:clamp(64px,9vw,120px) 0}
 .sec-h{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px 40px;margin-bottom:clamp(28px,4vw,44px)}
 .sec-h h2{font-size:clamp(32px,4.6vw,48px);line-height:1.04;letter-spacing:-.035em}
@@ -78,7 +78,7 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 <script>document.documentElement.classList.add("js")</script>
 
 <style>
-.nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:4px;padding:5px;border-radius:999px;background:rgba(255,255,255,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:var(--shadow);max-width:calc(100vw - 24px)}
+.nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:4px;padding:5px;border-radius:999px;background:rgba(255,255,255,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:var(--shadow);max-width:calc(100vw - 24px)}
 .nav .me{display:flex;align-items:center;gap:8px;padding-right:10px;text-decoration:none;font-weight:700;font-size:14px;white-space:nowrap;color:var(--moss)}
 .nav .me .ava{width:30px;height:30px;font-size:10px}
 .nav a.l{padding:8px 12px;border-radius:999px;color:var(--soft);text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap}
@@ -93,7 +93,7 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 </nav>
 
 <style>
-.hero{position:relative;padding:clamp(110px,13vw,150px) 0 clamp(48px,6vw,80px);overflow:hidden}
+.hero{position:relative;padding:clamp(110px,13vw,150px) 0 clamp(48px,6vw,80px);overflow:hidden;background:radial-gradient(48% 60% at 76% 62%,rgba(148,171,202,.20),transparent 72%)}
 .hero .row{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:center}
 /* Заголовок в одну строку: плашка камеры — Видеограф & монтажёр — плашка монтажки. Шрифт Gilroy Bold (если подключён), иначе близкий Montserrat Bold */
 @font-face{font-family:"Gilroy Title";font-weight:700;src:local("Gilroy Bold"),local("Gilroy-Bold")}
@@ -120,8 +120,8 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 .fc.l{left:6%;transform:rotate(-6deg)}.fc.r{right:6%;transform:rotate(6deg)}
 .fan:hover .fc.l{transform:rotate(-8deg) translateX(-8px)}.fan:hover .fc.r{transform:rotate(8deg) translateX(8px)}
 .fc.c{z-index:2;left:22%;width:56%;aspect-ratio:9/16;top:0;border:4px solid var(--white)}
-.pill{position:absolute;left:10px;bottom:10px;padding:4px 11px;border-radius:999px;background:rgba(22,40,72,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:var(--white);font-size:12px;font-weight:600;white-space:nowrap}
-.snd{position:absolute;right:10px;bottom:8px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(22,40,72,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);cursor:pointer;display:grid;place-items:center}
+.pill{position:absolute;left:10px;bottom:10px;padding:4px 11px;border-radius:999px;background:rgba(19,32,59,.7);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:var(--white);font-size:12px;font-weight:600;white-space:nowrap}
+.snd{position:absolute;right:10px;bottom:8px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(19,32,59,.7);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);cursor:pointer;display:grid;place-items:center}
 .snd svg{width:18px;height:18px;fill:none;stroke:var(--white);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:820px){.hero .row{grid-template-columns:minmax(0,1fr)}.fan{width:min(80%,400px)}}
 @media(max-width:600px){.t{flex-wrap:wrap;row-gap:.12em;font-size:10.5vw}}
@@ -132,7 +132,7 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
   <h1 class="t"><span class="sr">Видеограф и монтажёр</span>
     <span class="cam" aria-hidden="true"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><b>REC</b></span>
     <span class="a" aria-hidden="true">Видеограф</span><span class="amp" aria-hidden="true">&amp;</span><span class="b" aria-hidden="true">монтажёр</span>
-    <span class="nle" aria-hidden="true"><span><i style="width:30%;background:#90a8c0"></i><i style="width:50%;background:#3a6090"></i></span><span><i style="width:55%;background:#162848"></i><i style="width:35%;background:#90a8c0"></i></span><span><i style="width:20%;background:#c9d6e3"></i><i style="width:65%;background:#3a6090"></i></span></span>
+    <span class="nle" aria-hidden="true"><span><i style="width:30%;background:#94abca"></i><i style="width:50%;background:#13203b"></i></span><span><i style="width:55%;background:#13203b"></i><i style="width:35%;background:#e7edf5"></i></span><span><i style="width:20%;background:#e7edf5"></i><i style="width:65%;background:#5f82b3"></i></span></span>
   </h1>
   <div class="row">
   <div>
@@ -154,23 +154,22 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 
 <style>
 /* Обо мне — светлая панель на белом, отделена от фона скруглением и тенью */
-.about{background:var(--paper);color:var(--ink);margin:0 clamp(8px,1.5vw,20px);border-radius:clamp(26px,4vw,44px);box-shadow:var(--shadow)}
+.about{background:var(--paper);color:var(--ink);margin:0 clamp(8px,1.5vw,20px);border-radius:clamp(26px,4vw,44px);border:1px solid var(--line)}
 .ab{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
 .photo{aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--cream)}
 .photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.4s var(--ease)}
 .photo:hover img{transform:scale(1.03)}
 .who{margin-top:16px}.who b{display:block;font-weight:700;color:var(--moss)}.who span{color:var(--soft);font-size:14px}
 .facts{display:grid;gap:12px}
-.facts>div{background:var(--white);border:1px solid rgba(22,40,72,.07);border-radius:20px;padding:22px 24px}
+.facts>div{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:22px 24px}
 .facts h3{font-size:17px;color:var(--moss);margin:0 0 6px}
 .facts p{margin:0;color:var(--soft);font-size:16px;max-width:58ch}
 .uni{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:7px 14px 7px 8px;border-radius:999px;background:var(--moss);color:var(--white);font-size:14px;font-weight:600}
 .uni svg{width:26px;height:26px;padding:4px;border-radius:50%;background:var(--leaf);fill:none;stroke:var(--white);stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
 .kit{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.kit li{background:var(--paper);border:1px solid rgba(22,40,72,.08);border-radius:16px;padding:14px 12px;display:flex;flex-direction:column;gap:2px;transition:transform .4s var(--ease),box-shadow .4s}
+.kit li{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px 12px;display:flex;flex-direction:column;gap:2px;transition:transform .4s var(--ease),box-shadow .4s}
 .kit li:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
 .kit svg{width:34px;height:34px;padding:7px;margin-bottom:8px;border-radius:10px;background:var(--moss);fill:none;stroke:var(--white);stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
-.kit li:nth-child(2) svg,.kit li:nth-child(3) svg{background:var(--leaf)}
 .kit small{font-size:12px;color:var(--soft);font-weight:500}
 .kit b{font-size:15px;line-height:1.25;color:var(--moss);font-weight:700}
 @media(max-width:760px){.ab{grid-template-columns:minmax(0,1fr)}.photo{width:100%;max-width:520px;margin:0 auto}.who{text-align:center}}
@@ -195,14 +194,14 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 .tk{position:relative;height:clamp(150px,16vw,200px);margin:clamp(20px,4vw,40px) 0 0;overflow:hidden}
 .band{position:absolute;left:-4%;width:108%;top:50%;display:flex;overflow:hidden;padding:clamp(14px,1.6vw,20px) 0}
 .band.front{z-index:2;background:var(--moss);color:var(--white);transform:translateY(-50%) rotate(-3deg);box-shadow:0 18px 40px -18px rgba(10,16,32,.55)}
-.band.back{top:62%;background:var(--leaf);color:var(--cream);transform:translateY(-50%) rotate(2.5deg)}
+.band.back{top:62%;background:var(--cream);color:var(--moss);transform:translateY(-50%) rotate(2.5deg)}
 .band.front{top:40%}
 .band .row{display:flex;flex:none;gap:clamp(22px,3vw,40px);padding-right:clamp(22px,3vw,40px);align-items:center;animation:run 34s linear infinite}
 .band.back .row{animation-direction:reverse;animation-duration:40s}
 .band span{font-weight:800;font-size:clamp(20px,2.6vw,32px);white-space:nowrap;letter-spacing:-.02em;text-transform:uppercase}
 .band.back span{font-weight:600;font-size:clamp(15px,1.8vw,22px);letter-spacing:.04em}
 .band i{font-style:normal;color:var(--beige);font-size:.9em;flex:none}
-.band.back i{color:var(--white)}
+.band.back i{color:var(--leaf)}
 @keyframes run{to{transform:translateX(-100%)}}
 </style>
 <section class="tk" aria-label="Работал с: Bronx, Aqyldy bala, Hickmet, Mir Creative Bureau, Miqo Labs, PDD Resmi">
@@ -219,9 +218,9 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 .case:hover .cov img{transform:scale(1.05)}
 .cov::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(10,16,32,.85));pointer-events:none}
 .strip{position:absolute;z-index:1;right:12px;top:12px;display:flex;gap:4px}
-.strip img{position:static;width:34px;height:60px;border-radius:7px;object-fit:cover;border:2px solid rgba(232,238,244,.9)}
+.strip img{position:static;width:34px;height:60px;border-radius:7px;object-fit:cover;border:2px solid rgba(255,255,255,.92)}
 .case:hover .strip img{transform:none}
-.role{position:absolute;z-index:1;left:12px;top:12px;padding:4px 11px;border-radius:999px;background:var(--cream);color:var(--moss);font-size:12px;font-weight:700}
+.role{position:absolute;z-index:1;left:12px;top:12px;padding:4px 11px;border-radius:999px;background:rgba(255,255,255,.92);color:var(--moss);font-size:12px;font-weight:700}
 .nm{position:absolute;z-index:1;left:16px;right:16px;bottom:14px;color:var(--white);display:flex;justify-content:space-between;align-items:end;gap:10px}
 .nm b{font-size:clamp(19px,1.9vw,22px);font-weight:700;letter-spacing:-.02em;line-height:1.15}
 .nm em{font-style:normal;flex:none;width:36px;height:36px;border-radius:50%;background:var(--white);color:var(--moss);display:grid;place-items:center;font-weight:800;transition:transform .4s var(--ease)}
@@ -238,7 +237,7 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 
 
 <style>
-footer{background:#0a1020;color:var(--beige);padding:28px 0;font-size:14px}
+footer{background:var(--moss);color:var(--beige);padding:28px 0;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
 footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
 footer a{text-decoration:none;color:var(--cream)}footer a:hover{color:var(--white)}
@@ -255,7 +254,7 @@ dialog::backdrop{background:rgba(10,16,32,.6);backdrop-filter:blur(6px);-webkit-
 .mh{display:flex;justify-content:space-between;align-items:start;gap:16px;padding:24px 24px 6px}
 .mh h3{font-size:clamp(24px,3vw,32px);letter-spacing:-.03em}
 .mh p{margin:8px 0 0;color:var(--soft);max-width:60ch;font-size:15px}
-.mh .ig{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--leaf);text-decoration:none}
+.mh .ig{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--navy2);text-decoration:none}
 .mh .ig:hover{text-decoration:underline}
 .mh .ig[hidden]{display:none}
 .chip{display:inline-block;margin-top:10px;margin-right:6px;padding:4px 11px;border-radius:999px;background:var(--cream);color:var(--moss);font-size:12px;font-weight:700}
