@@ -64,26 +64,16 @@ a{color:inherit}
 dialog[open]{animation:pop .5s var(--ease)}dialog[open]::backdrop{animation:fade .4s ease}
 dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fadeOut .28s ease forwards}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1!important;transform:none!important;clip-path:none!important}}
-/* Матовое стекло в духе One UI Blur: сильное размытие фона, мягкий цветной полупрозрачный слой, едва заметная светлая грань
-   и мягкое пятно света внутри. Без глянцевых бликов. Форма — скруглённый прямоугольник, а не капсула */
-:root .btn:not(.plain),:root .nav a.w,:root .x{position:relative}
-:root .btn:not(.plain),:root .nav a.w,:root .x,:root .pill,:root .snd{isolation:isolate;overflow:hidden;
- background:radial-gradient(120% 90% at 62% 18%,rgba(255,255,255,.13),rgba(255,255,255,0) 60%),rgba(19,32,59,.9);
- -webkit-backdrop-filter:blur(26px) saturate(160%);backdrop-filter:blur(26px) saturate(160%);
- box-shadow:inset 0 0 0 1px rgba(255,255,255,.16),0 10px 26px -12px rgba(13,21,38,.45)}
-:root .btn:not(.plain){border-radius:15px}
+/* Кнопки и плашки — скруглённые прямоугольники вместо капсул и кругов; цвета и тени прежние */
+:root .btn:not(.plain){border-radius:14px}
 :root .btn:not(.plain) .ava{border-radius:10px}
 :root .nav{border-radius:18px}
-:root .nav a.w{border-radius:13px}
-:root .x{border-radius:14px}
-:root .pill{border-radius:10px;padding:5px 11px;background:radial-gradient(120% 90% at 62% 18%,rgba(255,255,255,.16),rgba(255,255,255,0) 60%),rgba(28,32,44,.26)}
-:root .snd{border-radius:13px;background:radial-gradient(120% 90% at 62% 18%,rgba(255,255,255,.16),rgba(255,255,255,0) 60%),rgba(28,32,44,.26)}
-:root .btn:not(.plain):hover,:root .nav a.w:hover,:root .x:hover{background:radial-gradient(120% 90% at 62% 18%,rgba(255,255,255,.18),rgba(255,255,255,0) 60%),rgba(30,48,86,.92)}
-:root .kit svg{border-radius:11px;background:radial-gradient(120% 90% at 62% 18%,rgba(255,255,255,.16),rgba(255,255,255,0) 60%),#1a2b4f;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 6px 14px -8px rgba(13,21,38,.5)}
-/* Продавленные карточки «Снимаю и монтирую…» и «Техника»: поверхность вдавлена в страницу —
-   тень у верхнего-левого внутреннего края и светлая грань у нижнего-правого */
-:root .facts>div{background:#eef1f5;border:0;box-shadow:inset 3px 3px 8px rgba(19,32,59,.11),inset -3px -3px 8px rgba(255,255,255,.95),inset 0 0 0 1px rgba(19,32,59,.04)}
-:root .kit li{border:0;box-shadow:0 1px 2px rgba(19,32,59,.06),0 6px 16px -10px rgba(19,32,59,.18)}
+:root .nav a.w,:root .nav a.l{border-radius:12px}
+:root .x{border-radius:12px}
+:root .snd{border-radius:12px}
+:root .pill{border-radius:9px}
+:root .nm em{border-radius:11px}
+:root .role,:root .chip{border-radius:8px}
 </style>
 </head>
 <body>
