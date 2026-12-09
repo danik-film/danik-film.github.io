@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Danial Uzakov — видеограф и монтажёр</title>
-<meta name="claude:search" content="Портфолио видеографа и монтажёра из Алматы в зелёной палитре: светлый фон, мох и листва. Веер из трёх вертикальных роликов с шоурилом, бегущая строка клиентов, сетка вертикальных кейсов с превью и плеером, блок обо мне на тёмно-зелёном фоне.">
+<meta name="claude:search" content="Портфолио видеографа и монтажёра из Алматы в тёмно-синей палитре: бледно-голубой фон, глубокий нэви и стальной синий. Веер из трёх вертикальных роликов с шоурилом, бегущая строка клиентов, сетка вертикальных кейсов с превью и плеером, блок обо мне сразу после героя на тёмно-синем фоне.">
 <meta name="description" content="Danial Uzakov — видеограф и монтажёр из Алматы. Съёмка и монтаж вертикальных видео для брендов, школ и экспертов.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://danik-film.github.io/">
@@ -21,9 +21,9 @@
 /* VOICE: спокойный, светлый, живой — структура референса, своя подача.
    IDEA: витрина вертикальных роликов: веер из трёх карточек, кейсы как вертикальные обложки.
    PICTURE: веер — шоурил Brain Up в центре, Bronx и ПДД Ресми выглядывают сзади.
-   COLOUR/TYPE: палитра пользователя — White #F5F5F5, Cream #DAD7CD, Beige #A3B18A, Leaf #588157, Moss #3A5A40. Только Manrope.
-   LAYOUT: меню-таблетка → герой с веером → бегущая строка клиентов → кейсы 3×2 → обо мне на мху → подвал. */
-:root{color-scheme:light;--white:#f5f5f5;--cream:#dad7cd;--beige:#a3b18a;--leaf:#588157;--moss:#3a5a40;--ink:#2a3f2e;--soft:#5e6e60;--paper:#fff;--r:22px;--shadow:0 1px 2px rgba(58,90,64,.08),0 10px 28px rgba(58,90,64,.10);--ease:cubic-bezier(.22,.8,.24,1)}
+   COLOUR/TYPE: палитра пользователя Navy Study — Pale Blue #E8EEF4, Sky Gray #90A8C0, Steel Blue #3A6090, Deep Navy #162848, Near-Black Navy #0A1020 (+ светлый тинт #C9D6E3). Только Manrope.
+   LAYOUT: меню-таблетка → герой с веером → обо мне на нэви → бегущая строка клиентов → кейсы 3×2 → подвал. */
+:root{color-scheme:light;--white:#e8eef4;--cream:#c9d6e3;--beige:#90a8c0;--leaf:#3a6090;--moss:#162848;--ink:#0a1020;--soft:#4a5a72;--paper:#fff;--r:22px;--shadow:0 1px 2px rgba(22,40,72,.08),0 10px 28px rgba(22,40,72,.10);--ease:cubic-bezier(.22,.8,.24,1)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{margin:0;background:var(--white);color:var(--ink);font:16px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -88,7 +88,7 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 </style>
 <nav class="nav" aria-label="Меню">
   <a class="me" href="#top"><span class="ava"><img src="media/me-ava.jpg" alt=""></span>Danial</a>
-  <a class="l" href="#cases">Кейсы</a><a class="l" href="#about">Обо мне</a>
+  <a class="l" href="#about">Обо мне</a><a class="l" href="#cases">Кейсы</a>
   <a class="w tg" href="https://t.me/danik_sko" target="_blank" rel="noopener">Написать</a>
 </nav>
 
@@ -101,12 +101,12 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 .t>*{flex:none}
 .t .a{color:var(--moss)}.t .b{color:var(--beige)}.t .amp{color:var(--leaf);font-size:.72em;letter-spacing:0;margin:0 .05em}
 .cam,.nle{display:inline-block;position:relative;height:.86em;border-radius:.16em;flex:none}
-.cam{width:1.3em;background:var(--moss);transform:rotate(-6deg);margin-right:.08em;box-shadow:0 .08em .2em rgba(42,63,46,.25)}
+.cam{width:1.3em;background:var(--moss);transform:rotate(-6deg);margin-right:.08em;box-shadow:0 .08em .2em rgba(10,16,32,.25)}
 .cam i{position:absolute;width:.16em;height:.16em;border:.03em solid var(--cream)}
 .cam .c1{left:.12em;top:.12em;border-right:0;border-bottom:0}.cam .c2{right:.12em;top:.12em;border-left:0;border-bottom:0}.cam .c3{left:.12em;bottom:.12em;border-right:0;border-top:0}.cam .c4{right:.12em;bottom:.12em;border-left:0;border-top:0}
 .cam b{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:.3em;font:800 .2em/1 Manrope,sans-serif;letter-spacing:.02em;color:var(--white)}
 .cam b::before{content:"";width:.6em;height:.6em;border-radius:50%;background:#e0453a}
-.nle{width:1.6em;background:#fff;border:.025em solid var(--cream);transform:rotate(5deg);margin-left:.08em;padding:.12em .1em;display:inline-flex;flex-direction:column;justify-content:center;gap:.06em;box-shadow:0 .08em .2em rgba(42,63,46,.2)}
+.nle{width:1.6em;background:#fff;border:.025em solid var(--cream);transform:rotate(5deg);margin-left:.08em;padding:.12em .1em;display:inline-flex;flex-direction:column;justify-content:center;gap:.06em;box-shadow:0 .08em .2em rgba(10,16,32,.2)}
 .nle span{display:flex;gap:.04em;height:.14em}.nle span i{display:block;border-radius:.03em;height:100%}
 .nle::after{content:"";position:absolute;left:58%;top:.06em;bottom:.06em;width:.03em;background:#e0453a}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
@@ -114,14 +114,14 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 .hero p b{color:var(--moss);font-weight:700}
 .acts{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:32px}
 .fan{position:relative;justify-self:center;width:min(100%,470px);aspect-ratio:1/1.04}
-.fc{position:absolute;overflow:hidden;background:var(--moss);border-radius:22px;box-shadow:0 30px 60px -24px rgba(42,63,46,.45),var(--shadow)}
+.fc{position:absolute;overflow:hidden;background:var(--moss);border-radius:22px;box-shadow:0 30px 60px -24px rgba(10,16,32,.45),var(--shadow)}
 .fc video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .fc.side{width:42%;aspect-ratio:9/16;top:10%;transition:transform .6s var(--ease)}
 .fc.l{left:6%;transform:rotate(-6deg)}.fc.r{right:6%;transform:rotate(6deg)}
 .fan:hover .fc.l{transform:rotate(-8deg) translateX(-8px)}.fan:hover .fc.r{transform:rotate(8deg) translateX(8px)}
 .fc.c{z-index:2;left:22%;width:56%;aspect-ratio:9/16;top:0;border:4px solid var(--white)}
-.pill{position:absolute;left:10px;bottom:10px;padding:4px 11px;border-radius:999px;background:rgba(58,90,64,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:var(--white);font-size:12px;font-weight:600;white-space:nowrap}
-.snd{position:absolute;right:10px;bottom:8px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(58,90,64,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);cursor:pointer;display:grid;place-items:center}
+.pill{position:absolute;left:10px;bottom:10px;padding:4px 11px;border-radius:999px;background:rgba(22,40,72,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:var(--white);font-size:12px;font-weight:600;white-space:nowrap}
+.snd{position:absolute;right:10px;bottom:8px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(22,40,72,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);cursor:pointer;display:grid;place-items:center}
 .snd svg{width:18px;height:18px;fill:none;stroke:var(--white);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:820px){.hero .row{grid-template-columns:minmax(0,1fr)}.fan{width:min(80%,400px)}}
 @media(max-width:600px){.t{flex-wrap:wrap;row-gap:.12em;font-size:10.5vw}}
@@ -132,7 +132,7 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
   <h1 class="t"><span class="sr">Видеограф и монтажёр</span>
     <span class="cam" aria-hidden="true"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><b>REC</b></span>
     <span class="a" aria-hidden="true">Видеограф</span><span class="amp" aria-hidden="true">&amp;</span><span class="b" aria-hidden="true">монтажёр</span>
-    <span class="nle" aria-hidden="true"><span><i style="width:30%;background:#a3b18a"></i><i style="width:50%;background:#588157"></i></span><span><i style="width:55%;background:#3a5a40"></i><i style="width:35%;background:#a3b18a"></i></span><span><i style="width:20%;background:#dad7cd"></i><i style="width:65%;background:#588157"></i></span></span>
+    <span class="nle" aria-hidden="true"><span><i style="width:30%;background:#90a8c0"></i><i style="width:50%;background:#3a6090"></i></span><span><i style="width:55%;background:#162848"></i><i style="width:35%;background:#90a8c0"></i></span><span><i style="width:20%;background:#c9d6e3"></i><i style="width:65%;background:#3a6090"></i></span></span>
   </h1>
   <div class="row">
   <div>
@@ -149,6 +149,33 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
       <button class="snd" id="snd" aria-label="Включить звук"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path id="sndX" d="m17 9 4 6m0-6-4 6"/></svg></button>
     </div>
   </div>
+  </div>
+</div></section>
+
+<style>
+.about{background:var(--moss);color:var(--cream);border-radius:clamp(24px,4vw,40px) clamp(24px,4vw,40px) 0 0}
+.about h2{color:var(--white)}.about h2 .g{color:var(--beige)}
+.ab{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.photo{aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--leaf)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.4s var(--ease)}
+.photo:hover img{transform:scale(1.03)}
+.who{margin-top:16px}.who b{display:block;font-weight:700;color:var(--white)}.who span{color:var(--beige);font-size:14px}
+.facts{display:grid;gap:12px}
+.facts div{background:rgba(232,238,244,.06);border:1px solid rgba(201,214,227,.16);border-radius:18px;padding:20px 22px}
+.facts h3{font-size:17px;color:var(--white);margin:0 0 4px}
+.facts p{margin:0;color:var(--cream);font-size:16px;max-width:58ch}
+@media(max-width:760px){.ab{grid-template-columns:minmax(0,1fr)}.photo{width:100%;max-width:520px;margin:0 auto}.who{text-align:center}}
+</style>
+<section class="sec about" id="about"><div class="wrap">
+  <div class="sec-h rv"><h2><span class="g">Обо мне</span>Danial Uzakov</h2></div>
+  <div class="ab">
+    <div><div class="photo rv"><img src="media/me.jpg" alt="Danial Uzakov с камерами Sony" loading="lazy"></div>
+      <div class="who"><b>Danial Uzakov</b><span>видеограф и монтажёр · Алматы</span></div></div>
+    <div class="facts">
+      <div class="rv" style="--i:1"><h3>Снимаю и монтирую около двух лет</h3><p>Работал с брендами, школами и экспертами: обучающие рилсы, реклама под таргет, репортажи, экспертный контент. Работаю по сценарию или брифу клиента и отвечаю за то, как ролик выглядит и звучит.</p></div>
+      <div class="rv" style="--i:2"><h3>Техника</h3><p>Снимаю на Sony a6700. Монтирую в Premiere Pro и CapCut на MacBook Air M5.</p></div>
+      <div class="rv" style="--i:3"><h3>Учёба</h3><p>Студент SDU University.</p></div>
+    </div>
   </div>
 </div></section>
 
@@ -172,9 +199,9 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 .cov img,.cov video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease),opacity .4s}
 .cov video{opacity:0}.case.prev .cov video{opacity:1}
 .case:hover .cov img{transform:scale(1.05)}
-.cov::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(42,63,46,.85));pointer-events:none}
+.cov::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(10,16,32,.85));pointer-events:none}
 .strip{position:absolute;z-index:1;right:12px;top:12px;display:flex;gap:4px}
-.strip img{position:static;width:34px;height:60px;border-radius:7px;object-fit:cover;border:2px solid rgba(245,245,245,.9)}
+.strip img{position:static;width:34px;height:60px;border-radius:7px;object-fit:cover;border:2px solid rgba(232,238,244,.9)}
 .case:hover .strip img{transform:none}
 .role{position:absolute;z-index:1;left:12px;top:12px;padding:4px 11px;border-radius:999px;background:var(--cream);color:var(--moss);font-size:12px;font-weight:700}
 .nm{position:absolute;z-index:1;left:16px;right:16px;bottom:14px;color:var(--white);display:flex;justify-content:space-between;align-items:end;gap:10px}
@@ -191,53 +218,28 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
   <div class="grid" id="grid"></div>
 </div></section>
 
-<style>
-.about{background:var(--moss);color:var(--cream);border-radius:clamp(24px,4vw,40px) clamp(24px,4vw,40px) 0 0}
-.about h2{color:var(--white)}.about h2 .g{color:var(--beige)}
-.ab{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
-.photo{aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--leaf)}
-.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.4s var(--ease)}
-.photo:hover img{transform:scale(1.03)}
-.who{margin-top:16px}.who b{display:block;font-weight:700;color:var(--white)}.who span{color:var(--beige);font-size:14px}
-.facts{display:grid;gap:12px}
-.facts div{background:rgba(245,245,245,.06);border:1px solid rgba(218,215,205,.16);border-radius:18px;padding:20px 22px}
-.facts h3{font-size:17px;color:var(--white);margin:0 0 4px}
-.facts p{margin:0;color:var(--cream);font-size:16px;max-width:58ch}
-@media(max-width:760px){.ab{grid-template-columns:minmax(0,1fr)}.photo{max-width:320px}}
-</style>
-<section class="sec about" id="about"><div class="wrap">
-  <div class="sec-h rv"><h2><span class="g">Обо мне</span>Danial Uzakov</h2></div>
-  <div class="ab">
-    <div><div class="photo rv"><img src="media/me.jpg" alt="Danial Uzakov с камерами Sony" loading="lazy"></div>
-      <div class="who"><b>Danial Uzakov</b><span>видеограф и монтажёр · Алматы</span></div></div>
-    <div class="facts">
-      <div class="rv" style="--i:1"><h3>Снимаю и монтирую около двух лет</h3><p>Работал с брендами, школами и экспертами: обучающие рилсы, реклама под таргет, репортажи, экспертный контент. Работаю по сценарию или брифу клиента и отвечаю за то, как ролик выглядит и звучит.</p></div>
-      <div class="rv" style="--i:2"><h3>Техника</h3><p>Снимаю на Sony a6700. Монтирую в Premiere Pro и CapCut на MacBook Air M5.</p></div>
-      <div class="rv" style="--i:3"><h3>Учёба</h3><p>Студент SDU University.</p></div>
-    </div>
-  </div>
-</div></section>
 
 <style>
-footer{background:#2f4a35;color:var(--beige);padding:28px 0;font-size:14px}
+footer{background:#0a1020;color:var(--beige);padding:28px 0;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
 footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
 footer a{text-decoration:none;color:var(--cream)}footer a:hover{color:var(--white)}
-.draft{font-size:12px;border:1px dashed rgba(218,215,205,.4);border-radius:8px;padding:3px 10px}
+.draft{font-size:12px;border:1px dashed rgba(201,214,227,.4);border-radius:8px;padding:3px 10px}
 </style>
 <footer id="contacts"><div class="wrap">
   <span>© 2026 Danial Uzakov · Алматы</span>
-    <nav><a class="tg" href="https://t.me/danik_sko" target="_blank" rel="noopener">Telegram @danik_sko</a><a href="#cases">Кейсы</a><a href="#about">Обо мне</a></nav>
+    <nav><a class="tg" href="https://t.me/danik_sko" target="_blank" rel="noopener">Telegram @danik_sko</a><a href="#about">Обо мне</a><a href="#cases">Кейсы</a></nav>
 </div></footer>
 
 <style>
-dialog{border:0;padding:0;width:min(1100px,calc(100vw - 24px));max-height:calc(100vh - 24px);border-radius:26px;background:var(--white);color:var(--ink);box-shadow:0 40px 80px -20px rgba(42,63,46,.45)}
-dialog::backdrop{background:rgba(42,63,46,.6);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+dialog{border:0;padding:0;width:min(1100px,calc(100vw - 24px));max-height:calc(100vh - 24px);border-radius:26px;background:var(--white);color:var(--ink);box-shadow:0 40px 80px -20px rgba(10,16,32,.45)}
+dialog::backdrop{background:rgba(10,16,32,.6);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .mh{display:flex;justify-content:space-between;align-items:start;gap:16px;padding:24px 24px 6px}
 .mh h3{font-size:clamp(24px,3vw,32px);letter-spacing:-.03em}
 .mh p{margin:8px 0 0;color:var(--soft);max-width:60ch;font-size:15px}
 .mh .ig{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--leaf);text-decoration:none}
 .mh .ig:hover{text-decoration:underline}
+.mh .ig[hidden]{display:none}
 .chip{display:inline-block;margin-top:10px;margin-right:6px;padding:4px 11px;border-radius:999px;background:var(--cream);color:var(--moss);font-size:12px;font-weight:700}
 .x{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--moss);color:var(--white);font-size:22px;cursor:pointer}
 .vids{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 24px 26px}
@@ -257,18 +259,18 @@ const P=[
  {name:'Bronx',ig:'bronx.amanzholova',role:'Монтаж',tag:'Обучающие рилсы',cover:'bronx-reaction',
   desc:'Обучающие ролики о боксе: упражнения, удары, работа ног',
   clips:[['bronx-reaction','Упражнения на реакцию'],['bronx-punch','Мощный удар'],['bronx-steps','4 основных шага в боксе']]},
- {name:'Ақылды бала мектебі',ig:'aqyldybala.mektebi',role:'Съёмка и монтаж',tag:'Школа',cover:'ab-nis',
-  desc:'Ролики о жизни школы: события, экзамены, интервью с учениками',
-  clips:[['ab-brainup','Brain Up'],['ab-nis','Пробный экзамен НИШ'],['ab-qazaq-day','Qazaq Day'],['ab-eki-qyz','Екі қыз']]},
- {name:'Hickmet × Buhari School',ig:null,role:'Монтаж',tag:'Таргет · 1 из 5',cover:'target-ad',
-  desc:'Серия рекламных роликов для таргета — здесь избранный',
-  clips:[['target-ad','Рекламный ролик']]},
- {name:'Mir Creative Bureau',ig:'mir.creativebureau',role:'Монтаж',tag:'Экспертный контент · 2 из 3',cover:'mir-content-plan',
-  desc:'Экспертные рилсы для креативного бюро',
-  clips:[['mir-content-plan','Готовый контент-план'],['mir-golden-era','Золотая эра контента']]},
  {name:'Miqo Labs',ig:'miqo_labs',role:'Монтаж',tag:'Таргет',cover:'miqo-target-8',
   desc:'Ролики для таргетированной рекламы и подводка к подкасту',
   clips:[['miqo-target-3','Таргет: «Хватит рилсы на фоне»'],['miqo-target-8','Таргет: «Вторая смена»'],['miqo-podcast-intro','Подводка к подкасту']]},
+ {name:'Hickmet × Buhari School',ig:'hickmet_travel',role:'Монтаж',tag:'Реклама · Таргет',cover:'hickmet-saudi',
+  desc:'Серия рекламных роликов для таргета — здесь избранные',
+  clips:[['hickmet-saudi','Hickmet × Visit Saudi'],['target-ad','Умра с Buhari School']]},
+ {name:'Mir Creative Bureau',ig:'mir.creativebureau',role:'Монтаж',tag:'Экспертный контент · 2 из 3',cover:'mir-content-plan',
+  desc:'Экспертные рилсы для креативного бюро',
+  clips:[['mir-content-plan','Готовый контент-план'],['mir-golden-era','Золотая эра контента']]},
+ {name:'Ақылды бала мектебі',ig:'aqyldybala.mektebi',role:'Съёмка и монтаж',tag:'Школа',cover:'ab-nis',
+  desc:'Ролики о жизни школы: события, экзамены, интервью с учениками',
+  clips:[['ab-brainup','Brain Up'],['ab-nis','Пробный экзамен НИШ'],['ab-qazaq-day','Qazaq Day'],['ab-eki-qyz','Екі қыз']]},
  {name:'ПДД Ресми',ig:'pddresmi',role:'Съёмка и монтаж',tag:'Автошкола',cover:'pdd-1',
   desc:'Ситуативные ролики для автошколы на казахском',
   clips:[['pdd-1','Жігітің есік ашпай ма?'],['pdd-2','Қандай дауыс шығады?']]}
