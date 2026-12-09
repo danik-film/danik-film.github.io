@@ -216,8 +216,9 @@ body::before{content:"";position:absolute;z-index:0;top:0;bottom:0;left:0;right:
 </div></section>
 
 <style>
-/* Бегущая строка — две скрещённые ленты: клиенты на нэви и навыки на стальном синем, едут навстречу */
-.tk{position:relative;height:clamp(150px,16vw,200px);margin:clamp(20px,4vw,40px) 0 0;overflow:hidden}
+/* Бегущая строка — две скрещённые ленты: клиенты на нэви и навыки на стальном синем, едут навстречу.
+   Высота растёт с шириной экрана: наклонённая лента на широком экране поднимается выше, и иначе её угол обрезается. */
+.tk{position:relative;height:calc(130px + 7vw);margin:clamp(20px,4vw,40px) 0 0;overflow:hidden}
 .band{position:absolute;left:-4%;width:108%;top:50%;display:flex;overflow:hidden;padding:clamp(14px,1.6vw,20px) 0}
 .band.front{z-index:2;background:var(--moss);color:var(--white);transform:translateY(-50%) rotate(-3deg);box-shadow:0 18px 40px -18px rgba(10,16,32,.55)}
 .band.back{top:62%;background:var(--cream);color:var(--moss);transform:translateY(-50%) rotate(2.5deg)}
