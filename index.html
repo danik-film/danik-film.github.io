@@ -321,7 +321,7 @@ function open(i){const p=P[i];
   document.getElementById('mdD').textContent=p.desc+'.';
   const a=document.getElementById('mdI');
   if(p.ig){a.hidden=false;a.href='https://www.instagram.com/'+p.ig+'/';a.textContent='Instagram: @'+p.ig+' ↗'}else{a.hidden=true}
-  mv.innerHTML=p.clips.map(c=>`<figure><video src="media/${c[0]}.mp4" poster="media/${c[0]}.jpg" controls playsinline preload="none"></video><figcaption>${esc(c[1])}</figcaption></figure>`).join('');
+  mv.innerHTML=p.clips.map(c=>`<figure><video src="media/${c[0]}.mp4" poster="media/${c[0]}.jpg" controls playsinline preload="none" aria-label="${esc(c[1])}"></video></figure>`).join('');
   mv.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>mv.querySelectorAll('video').forEach(o=>{if(o!==v)o.pause()})));
   reel.pause();
   if(md.showModal)md.showModal();else md.setAttribute('open','');}
