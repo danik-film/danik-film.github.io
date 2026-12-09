@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Danial Uzakov — видеограф и монтажёр</title>
-<meta name="claude:search" content="Портфолио видеографа и монтажёра из Алматы в премиальной бело-нэви палитре: белый фон, глубокий тёмно-синий и немного светло-голубого акцента. Веер из трёх вертикальных роликов с шоурилом, бегущая строка клиентов, сетка вертикальных кейсов с превью и плеером, блок обо мне сразу после героя на белой панели, скрещённые бегущие ленты клиентов и навыков.">
+<meta name="claude:search" content="Портфолио видеографа и монтажёра из Алматы в премиальной бело-нэви палитре: белый фон, глубокий тёмно-синий, нейтральный серый; части разделены тонкими еле заметными голубыми полосками. Веер из трёх вертикальных роликов с шоурилом, бегущая строка клиентов, сетка вертикальных кейсов с превью и плеером, блок обо мне сразу после героя на белой панели, скрещённые бегущие ленты клиентов и навыков.">
 <meta name="description" content="Danial Uzakov — видеограф и монтажёр из Алматы. Съёмка и монтаж вертикальных видео для брендов, школ и экспертов.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://danik-film.github.io/">
@@ -21,14 +21,14 @@
 /* VOICE: спокойный, светлый, живой — структура референса, своя подача.
    IDEA: витрина вертикальных роликов: веер из трёх карточек, кейсы как вертикальные обложки.
    PICTURE: веер — шоурил Brain Up в центре, Bronx и PDD Resmi выглядывают сзади.
-   COLOUR/TYPE: премиальная бело-нэви палитра — White #FFFFFF, Mist #F5F7FA, Ice Blue #E7EDF5, Light Blue #94ABCA, Soft Blue #5F82B3, Deep Navy #13203B, Ink #0D1526. Синий — только акцентом. Только Manrope.
+   COLOUR/TYPE: премиальная бело-нэви палитра — White #FFFFFF, Mist #F6F7F9, Fog #EEF0F3, Gray #A3A9B4, Deep Navy #13203B, Ink #0D1526. Голубой — только в тонких полосках-разделителях (#D6E2F0). Только Manrope.
    LAYOUT: меню-таблетка → герой с веером → обо мне на белой панели → две скрещённые бегущие ленты → кейсы 3×2 → подвал. */
-:root{color-scheme:light;--white:#fff;--cream:#e7edf5;--beige:#94abca;--leaf:#5f82b3;--moss:#13203b;--navy2:#24375f;--ink:#0d1526;--soft:#5b6474;--paper:#f5f7fa;--line:rgba(19,32,59,.08);--r:22px;--shadow:0 1px 2px rgba(19,32,59,.05),0 14px 36px rgba(19,32,59,.08);--ease:cubic-bezier(.22,.8,.24,1)}
+:root{color-scheme:light;--white:#fff;--cream:#eef0f3;--beige:#a3a9b4;--leaf:#8a919d;--moss:#13203b;--navy2:#24375f;--ink:#0d1526;--soft:#5b6474;--paper:#f6f7f9;--sep:#d6e2f0;--line:rgba(19,32,59,.08);--r:22px;--shadow:0 1px 2px rgba(19,32,59,.05),0 14px 36px rgba(19,32,59,.08);--ease:cubic-bezier(.22,.8,.24,1)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{margin:0;background:var(--white);color:var(--ink);font:16px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-weight:700;margin:0;text-wrap:balance;color:var(--moss)}
-h1 .g,h2 .g{color:var(--leaf);display:block;font-weight:500}
+h1 .g,h2 .g{color:var(--beige);display:block;font-weight:500}
 a{color:inherit}
 .wrap{max-width:1168px;margin:0 auto;padding:0 max(44px,5vw)}
 @media(max-width:600px){.wrap{padding:0 18px}}
@@ -93,13 +93,15 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 </nav>
 
 <style>
-.hero{position:relative;padding:clamp(110px,13vw,150px) 0 clamp(48px,6vw,80px);overflow:hidden;background:radial-gradient(48% 60% at 76% 62%,rgba(148,171,202,.20),transparent 72%)}
+.hero{position:relative;padding:clamp(110px,13vw,150px) 0 clamp(48px,6vw,80px);overflow:hidden}
+/* Тонкая голубая полоска-разделитель между частями, как в референсе */
+.sep{height:1px;border:0;margin:0;background:var(--sep)}
 .hero .row{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:center}
 /* Заголовок в одну строку: плашка камеры — Видеограф & монтажёр — плашка монтажки. Шрифт Gilroy Bold (если подключён), иначе близкий Montserrat Bold */
 @font-face{font-family:"Gilroy Title";font-weight:700;src:local("Gilroy Bold"),local("Gilroy-Bold")}
 .t{position:relative;display:flex;align-items:center;justify-content:center;gap:.22em;margin:0 0 clamp(36px,5vw,64px);font:700 clamp(24px,6.1vw,74px)/1 "Gilroy Title",Montserrat,Manrope,sans-serif;letter-spacing:-.04em;white-space:nowrap}
 .t>*{flex:none}
-.t .a{color:var(--moss)}.t .b{color:var(--beige)}.t .amp{color:var(--leaf);font-size:.72em;letter-spacing:0;margin:0 .05em}
+.t .a{color:var(--moss)}.t .b{color:var(--beige)}.t .amp{color:var(--moss);font-size:.72em;letter-spacing:0;margin:0 .05em}
 .cam,.nle{display:inline-block;position:relative;height:.86em;border-radius:.16em;flex:none}
 .cam{width:1.3em;background:var(--moss);transform:rotate(-6deg);margin-right:.08em;box-shadow:0 .08em .2em rgba(10,16,32,.25)}
 .cam i{position:absolute;width:.16em;height:.16em;border:.03em solid var(--cream)}
@@ -132,7 +134,7 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
   <h1 class="t"><span class="sr">Видеограф и монтажёр</span>
     <span class="cam" aria-hidden="true"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><b>REC</b></span>
     <span class="a" aria-hidden="true">Видеограф</span><span class="amp" aria-hidden="true">&amp;</span><span class="b" aria-hidden="true">монтажёр</span>
-    <span class="nle" aria-hidden="true"><span><i style="width:30%;background:#94abca"></i><i style="width:50%;background:#13203b"></i></span><span><i style="width:55%;background:#13203b"></i><i style="width:35%;background:#e7edf5"></i></span><span><i style="width:20%;background:#e7edf5"></i><i style="width:65%;background:#5f82b3"></i></span></span>
+    <span class="nle" aria-hidden="true"><span><i style="width:30%;background:#a3a9b4"></i><i style="width:50%;background:#13203b"></i></span><span><i style="width:55%;background:#13203b"></i><i style="width:35%;background:#eef0f3"></i></span><span><i style="width:20%;background:#eef0f3"></i><i style="width:65%;background:#24375f"></i></span></span>
   </h1>
   <div class="row">
   <div>
@@ -153,21 +155,21 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 </div></section>
 
 <style>
-/* Обо мне — светлая панель на белом, отделена от фона скруглением и тенью */
-.about{background:var(--paper);color:var(--ink);margin:0 clamp(8px,1.5vw,20px);border-radius:clamp(26px,4vw,44px);border:1px solid var(--line)}
+/* Обо мне — белая часть, отделена сверху и снизу тонкими голубыми полосками */
+.about{background:var(--white);color:var(--ink)}
 .ab{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
 .photo{aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--cream)}
 .photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.4s var(--ease)}
 .photo:hover img{transform:scale(1.03)}
 .who{margin-top:16px}.who b{display:block;font-weight:700;color:var(--moss)}.who span{color:var(--soft);font-size:14px}
 .facts{display:grid;gap:12px}
-.facts>div{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:22px 24px}
+.facts>div{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 24px}
 .facts h3{font-size:17px;color:var(--moss);margin:0 0 6px}
 .facts p{margin:0;color:var(--soft);font-size:16px;max-width:58ch}
 .uni{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:7px 14px 7px 8px;border-radius:999px;background:var(--moss);color:var(--white);font-size:14px;font-weight:600}
-.uni svg{width:26px;height:26px;padding:4px;border-radius:50%;background:var(--leaf);fill:none;stroke:var(--white);stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.uni svg{width:26px;height:26px;padding:4px;border-radius:50%;background:var(--navy2);fill:none;stroke:var(--white);stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
 .kit{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.kit li{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px 12px;display:flex;flex-direction:column;gap:2px;transition:transform .4s var(--ease),box-shadow .4s}
+.kit li{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:14px 12px;display:flex;flex-direction:column;gap:2px;transition:transform .4s var(--ease),box-shadow .4s}
 .kit li:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
 .kit svg{width:34px;height:34px;padding:7px;margin-bottom:8px;border-radius:10px;background:var(--moss);fill:none;stroke:var(--white);stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
 .kit small{font-size:12px;color:var(--soft);font-weight:500}
@@ -175,6 +177,7 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 @media(max-width:760px){.ab{grid-template-columns:minmax(0,1fr)}.photo{width:100%;max-width:520px;margin:0 auto}.who{text-align:center}}
 @media(max-width:520px){.facts>div{padding:18px 16px}.kit{gap:6px}.kit li{padding:10px 8px;border-radius:13px}.kit svg{width:28px;height:28px;padding:5px;margin-bottom:6px}.kit small{font-size:10.5px}.kit b{font-size:12.5px}.uni{font-size:13px}}
 </style>
+<div class="wrap"><hr class="sep"></div>
 <section class="sec about" id="about"><div class="wrap">
   <div class="sec-h rv"><h2><span class="g">Обо мне</span>Danial Uzakov</h2></div>
   <div class="ab">
@@ -201,9 +204,10 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 .band span{font-weight:800;font-size:clamp(20px,2.6vw,32px);white-space:nowrap;letter-spacing:-.02em;text-transform:uppercase}
 .band.back span{font-weight:600;font-size:clamp(15px,1.8vw,22px);letter-spacing:.04em}
 .band i{font-style:normal;color:var(--beige);font-size:.9em;flex:none}
-.band.back i{color:var(--leaf)}
+.band.back i{color:var(--beige)}
 @keyframes run{to{transform:translateX(-100%)}}
 </style>
+<div class="wrap"><hr class="sep"></div>
 <section class="tk" aria-label="Работал с: Bronx, Aqyldy bala, Hickmet, Mir Creative Bureau, Miqo Labs, PDD Resmi">
   <div class="band back" aria-hidden="true"><div class="row"><span>Съёмка</span><i aria-hidden="true">✦</i><span>Монтаж</span><i aria-hidden="true">✦</i><span>Цветокоррекция</span><i aria-hidden="true">✦</i><span>Звук</span><i aria-hidden="true">✦</i><span>Субтитры</span><i aria-hidden="true">✦</i><span>Вертикальные видео</span><i aria-hidden="true">✦</i><span>Съёмка</span><i aria-hidden="true">✦</i><span>Монтаж</span><i aria-hidden="true">✦</i><span>Цветокоррекция</span><i aria-hidden="true">✦</i><span>Звук</span><i aria-hidden="true">✦</i><span>Субтитры</span><i aria-hidden="true">✦</i><span>Вертикальные видео</span><i aria-hidden="true">✦</i></div><div class="row"><span>Съёмка</span><i aria-hidden="true">✦</i><span>Монтаж</span><i aria-hidden="true">✦</i><span>Цветокоррекция</span><i aria-hidden="true">✦</i><span>Звук</span><i aria-hidden="true">✦</i><span>Субтитры</span><i aria-hidden="true">✦</i><span>Вертикальные видео</span><i aria-hidden="true">✦</i><span>Съёмка</span><i aria-hidden="true">✦</i><span>Монтаж</span><i aria-hidden="true">✦</i><span>Цветокоррекция</span><i aria-hidden="true">✦</i><span>Звук</span><i aria-hidden="true">✦</i><span>Субтитры</span><i aria-hidden="true">✦</i><span>Вертикальные видео</span><i aria-hidden="true">✦</i></div></div>
   <div class="band front" aria-hidden="true"><div class="row"><span>Bronx</span><i aria-hidden="true">✦</i><span>Aqyldy bala</span><i aria-hidden="true">✦</i><span>Hickmet</span><i aria-hidden="true">✦</i><span>Mir Creative Bureau</span><i aria-hidden="true">✦</i><span>Miqo Labs</span><i aria-hidden="true">✦</i><span>PDD Resmi</span><i aria-hidden="true">✦</i></div><div class="row"><span>Bronx</span><i aria-hidden="true">✦</i><span>Aqyldy bala</span><i aria-hidden="true">✦</i><span>Hickmet</span><i aria-hidden="true">✦</i><span>Mir Creative Bureau</span><i aria-hidden="true">✦</i><span>Miqo Labs</span><i aria-hidden="true">✦</i><span>PDD Resmi</span><i aria-hidden="true">✦</i></div></div>
@@ -230,6 +234,7 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:540px){.grid{grid-template-columns:minmax(0,1fr)}.cov{aspect-ratio:4/4.6}}
 </style>
+<div class="wrap" style="margin-top:clamp(20px,4vw,40px)"><hr class="sep"></div>
 <section class="sec" id="cases"><div class="wrap">
   <div class="sec-h rv"><h2><span class="g">Избранные</span>кейсы</h2><p>Шесть проектов. Нажмите на кейс, чтобы посмотреть ролики со звуком.</p></div>
   <div class="grid" id="grid"></div>
