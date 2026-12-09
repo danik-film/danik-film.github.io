@@ -113,7 +113,12 @@ body::before{content:"";position:absolute;z-index:0;top:0;bottom:0;left:0;right:
 .cg text.k{font-weight:700;fill:var(--navy2);opacity:.55}
 .ct.anim .cg [data-d]{stroke-dasharray:1;stroke-dashoffset:1;animation:draw .5s cubic-bezier(.65,0,.35,1) forwards;animation-delay:var(--dl)}
 .ct.anim .cg .fade{opacity:0;animation:fadeIn .3s ease forwards;animation-delay:var(--dl)}
-.ct.anim .ln{clip-path:inset(-30% 100% -30% -6%);animation:ink .5s cubic-bezier(.65,0,.35,1) forwards;animation-delay:calc(.38s + var(--li,0)*.14s)}
+/* Буквы «рисуются» как у дизайнера: сначала тонкий контур обводит каждую букву, потом появляется заливка, контур растворяется.
+   Во время анимации видны SVG-копии слов поверх тех же координат, после — обычный текст */
+.cg .tw{fill:var(--c);fill-opacity:0;stroke:var(--c);stroke-width:1.15;stroke-linejoin:round;stroke-dasharray:var(--L) var(--L);stroke-dashoffset:var(--L)}
+.ct:not(.anim) .cg .tw{display:none}
+.ct.anim .lines{opacity:0}
+.ct.anim .cg .tw{animation:outline .62s cubic-bezier(.65,0,.35,1) var(--dl) forwards,fillIn .34s ease calc(var(--dl) + .5s) forwards}
 .ct.anim .fn{opacity:0;filter:blur(4px);animation:rise .35s var(--ease) forwards}
 .ct.anim .fn{animation-delay:.62s}
 /* пока линии не построены — прячем; если скрипт не сработает, всё равно покажем через 2 с */
@@ -121,8 +126,9 @@ body::before{content:"";position:absolute;z-index:0;top:0;bottom:0;left:0;right:
 @keyframes draw{to{stroke-dashoffset:0}}
 @keyframes fadeIn{to{opacity:1}}
 @keyframes rise{to{opacity:1;filter:none}}
-@keyframes ink{to{clip-path:inset(-30% -6% -30% -6%)}}
-@media (prefers-reduced-motion:reduce){.ct .ln{clip-path:none!important}.ct .cg [data-d]{stroke-dashoffset:0!important;stroke-dasharray:none!important}.ct .cg .fade,.ct .ln,.ct .fn,.ct.pre .cg{opacity:1!important;filter:none!important}}
+@keyframes outline{to{stroke-dashoffset:0}}
+@keyframes fillIn{to{fill-opacity:1;stroke-opacity:0}}
+@media (prefers-reduced-motion:reduce){.ct .cg .tw{display:none!important}.ct .lines{opacity:1!important}.ct .cg [data-d]{stroke-dashoffset:0!important;stroke-dasharray:none!important}.ct .cg .fade,.ct .ln,.ct .fn,.ct.pre .cg{opacity:1!important;filter:none!important}}
 @media(max-width:600px){.ct .lines{flex-direction:column;align-items:center;gap:0;font-size:11vw}.ct .cg{left:-18px;width:calc(100% + 36px)}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .hero p{color:var(--soft);font-size:17px;margin:0 0 18px;max-width:44ch}
@@ -372,7 +378,10 @@ if(CT){const NS='http://www.w3.org/2000/svg',cv=document.createElement('canvas')
    const g=[['ascender',base-M.asc],['cap height',base-M.cap],['x-height',base-M.xh],['baseline',base],['descender',base+M.desc]];
    if(M.asc-M.cap<M.fs*.07)g.shift();
    g.forEach(([n,y])=>{if(!hs.some(o=>Math.abs(o.y-y)<2))hs.push({n,y,main:n==='baseline'})});
-   ln.querySelectorAll('.w,.amp').forEach(s=>{const r=s.getBoundingClientRect();words.push({l:r.left-R.left,r:r.right-R.left,base,cap:base-M.cap,amp:s.classList.contains('amp')})});
+   ln.querySelectorAll('.w,.amp').forEach(s=>{const r=s.getBoundingClientRect(),cs=getComputedStyle(s);
+    const t=el(svg,'text',{x:r.left-R.left,y:base},'tw',.26+li*.12+(s.classList.contains('amp')?0:li*.04));t.textContent=s.textContent;
+    t.style.font=`${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;t.style.letterSpacing=cs.letterSpacing;t.style.setProperty('--c',cs.color);t.style.setProperty('--L',parseFloat(cs.fontSize)*7+'px');
+    words.push({l:r.left-R.left,r:r.right-R.left,base,cap:base-M.cap,amp:s.classList.contains('amp')})});
    const o=ln.querySelector('.o');
    if(o){const r=o.getBoundingClientRect();O={cx:r.left-R.left+(M.o.actualBoundingBoxRight-M.o.actualBoundingBoxLeft)/2,cy:base-M.xh/2,rr:Math.max(M.o.actualBoundingBoxRight+M.o.actualBoundingBoxLeft,M.xh)/2+1,xh:M.xh,base}}
   });
@@ -389,8 +398,9 @@ if(CT){const NS='http://www.w3.org/2000/svg',cv=document.createElement('canvas')
    const rx=Math.max(...words.filter(w=>Math.abs(w.base-O.base)<2).map(w=>w.r)),x=rx+Math.min(26,W*.03),y1=O.base-O.xh,y2=O.base;
    el(svg,'path',{d:`M${x} ${y1}V${y2}M${x-4} ${y1}H${x+4}M${x-4} ${y2}H${x+4}`},'dim fade',.72);
    el(svg,'text',{x:x+8,y:(y1+y2)/2+3},'k fade',.76).textContent='x'}
+  svg.querySelectorAll('.tw').forEach(t=>svg.appendChild(t)); // буквы поверх линий, как обычный текст
  };
- let go=0;const start=()=>{if(go)return;go=1;try{build();CT.classList.add('anim');setTimeout(()=>CT.classList.remove('anim'),1400)}catch(e){console.warn(e)}CT.classList.remove('pre')};
+ let go=0;const start=()=>{if(go)return;go=1;try{build();CT.classList.add('anim');setTimeout(()=>CT.classList.remove('anim'),1350)}catch(e){console.warn(e)}CT.classList.remove('pre')};
  (document.fonts&&document.fonts.ready||Promise.resolve()).then(start,start);setTimeout(start,1200);
  if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',()=>{try{build()}catch(e){}});
  let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(build,80)});
