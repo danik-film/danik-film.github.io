@@ -94,8 +94,13 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 
 <style>
 .hero{position:relative;padding:clamp(110px,13vw,150px) 0 clamp(48px,6vw,80px);overflow:hidden}
-/* Тонкая голубая полоска-разделитель между частями, как в референсе */
-.sep{height:1px;border:0;margin:0;background:var(--sep)}
+/* Сетка-рамка как в референсе: две вертикальные голубые линии по краям колонки на всю высоту
+   и горизонтальные линии от края до края экрана между частями. На телефоне — только горизонтальные */
+body{position:relative}
+body::before{content:"";position:absolute;z-index:0;top:0;bottom:0;left:0;right:0;margin:0 auto;width:min(1168px,calc(100% - 32px));border-left:1px solid var(--sep);border-right:1px solid var(--sep);pointer-events:none}
+.sep{position:relative;z-index:1;display:block;width:100%;height:1px;border:0;margin:0;background:var(--sep)}
+.tk,footer{position:relative;z-index:1}
+@media(max-width:600px){body::before{display:none}}
 .hero .row{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:center}
 /* Заголовок в одну строку: плашка камеры — Видеограф & монтажёр — плашка монтажки. Шрифт Gilroy Bold (если подключён), иначе близкий Montserrat Bold */
 @font-face{font-family:"Gilroy Title";font-weight:700;src:local("Gilroy Bold"),local("Gilroy-Bold")}
@@ -166,8 +171,8 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 .facts>div{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 24px}
 .facts h3{font-size:17px;color:var(--moss);margin:0 0 6px}
 .facts p{margin:0;color:var(--soft);font-size:16px;max-width:58ch}
-.uni{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:7px 14px 7px 8px;border-radius:999px;background:var(--moss);color:var(--white);font-size:14px;font-weight:600}
-.uni svg{width:26px;height:26px;padding:4px;border-radius:50%;background:var(--navy2);fill:none;stroke:var(--white);stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.uni{display:inline-flex;align-items:center;gap:6px;margin-top:14px;color:var(--soft);font-size:13px;font-weight:500}
+.uni svg{width:16px;height:16px;fill:none;stroke:var(--beige);stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
 .kit{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 .kit li{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:14px 12px;display:flex;flex-direction:column;gap:2px;transition:transform .4s var(--ease),box-shadow .4s}
 .kit li:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
@@ -177,7 +182,7 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 @media(max-width:760px){.ab{grid-template-columns:minmax(0,1fr)}.photo{width:100%;max-width:520px;margin:0 auto}.who{text-align:center}}
 @media(max-width:520px){.facts>div{padding:18px 16px}.kit{gap:6px}.kit li{padding:10px 8px;border-radius:13px}.kit svg{width:28px;height:28px;padding:5px;margin-bottom:6px}.kit small{font-size:10.5px}.kit b{font-size:12.5px}.uni{font-size:13px}}
 </style>
-<div class="wrap"><hr class="sep"></div>
+<hr class="sep">
 <section class="sec about" id="about"><div class="wrap">
   <div class="sec-h rv"><h2><span class="g">Обо мне</span>Danial Uzakov</h2></div>
   <div class="ab">
@@ -207,7 +212,7 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 .band.back i{color:var(--beige)}
 @keyframes run{to{transform:translateX(-100%)}}
 </style>
-<div class="wrap"><hr class="sep"></div>
+<hr class="sep">
 <section class="tk" aria-label="Работал с: Bronx, Aqyldy bala, Hickmet, Mir Creative Bureau, Miqo Labs, PDD Resmi">
   <div class="band back" aria-hidden="true"><div class="row"><span>Съёмка</span><i aria-hidden="true">✦</i><span>Монтаж</span><i aria-hidden="true">✦</i><span>Цветокоррекция</span><i aria-hidden="true">✦</i><span>Звук</span><i aria-hidden="true">✦</i><span>Субтитры</span><i aria-hidden="true">✦</i><span>Вертикальные видео</span><i aria-hidden="true">✦</i><span>Съёмка</span><i aria-hidden="true">✦</i><span>Монтаж</span><i aria-hidden="true">✦</i><span>Цветокоррекция</span><i aria-hidden="true">✦</i><span>Звук</span><i aria-hidden="true">✦</i><span>Субтитры</span><i aria-hidden="true">✦</i><span>Вертикальные видео</span><i aria-hidden="true">✦</i></div><div class="row"><span>Съёмка</span><i aria-hidden="true">✦</i><span>Монтаж</span><i aria-hidden="true">✦</i><span>Цветокоррекция</span><i aria-hidden="true">✦</i><span>Звук</span><i aria-hidden="true">✦</i><span>Субтитры</span><i aria-hidden="true">✦</i><span>Вертикальные видео</span><i aria-hidden="true">✦</i><span>Съёмка</span><i aria-hidden="true">✦</i><span>Монтаж</span><i aria-hidden="true">✦</i><span>Цветокоррекция</span><i aria-hidden="true">✦</i><span>Звук</span><i aria-hidden="true">✦</i><span>Субтитры</span><i aria-hidden="true">✦</i><span>Вертикальные видео</span><i aria-hidden="true">✦</i></div></div>
   <div class="band front" aria-hidden="true"><div class="row"><span>Bronx</span><i aria-hidden="true">✦</i><span>Aqyldy bala</span><i aria-hidden="true">✦</i><span>Hickmet</span><i aria-hidden="true">✦</i><span>Mir Creative Bureau</span><i aria-hidden="true">✦</i><span>Miqo Labs</span><i aria-hidden="true">✦</i><span>PDD Resmi</span><i aria-hidden="true">✦</i></div><div class="row"><span>Bronx</span><i aria-hidden="true">✦</i><span>Aqyldy bala</span><i aria-hidden="true">✦</i><span>Hickmet</span><i aria-hidden="true">✦</i><span>Mir Creative Bureau</span><i aria-hidden="true">✦</i><span>Miqo Labs</span><i aria-hidden="true">✦</i><span>PDD Resmi</span><i aria-hidden="true">✦</i></div></div>
@@ -234,7 +239,7 @@ dialog.out{animation:popOut .28s ease forwards}dialog.out::backdrop{animation:fa
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:540px){.grid{grid-template-columns:minmax(0,1fr)}.cov{aspect-ratio:4/4.6}}
 </style>
-<div class="wrap" style="margin-top:clamp(20px,4vw,40px)"><hr class="sep"></div>
+<hr class="sep" style="margin-top:clamp(20px,4vw,40px)">
 <section class="sec" id="cases"><div class="wrap">
   <div class="sec-h rv"><h2><span class="g">Избранные</span>кейсы</h2><p>Шесть проектов. Нажмите на кейс, чтобы посмотреть ролики со звуком.</p></div>
   <div class="grid" id="grid"></div>
